@@ -5,7 +5,7 @@ A mid-90s style browser game where you name streets so their intersections creat
 **Live:** https://jmm5101.github.io/Punny-Place-Planner-Way/
 
 ## Version
-**v5.1**
+**v6.5**
 
 ## Features
 
@@ -30,8 +30,3 @@ A mid-90s style browser game where you name streets so their intersections creat
     All traffic from any street or cul-de-sac must ascend the hierarchy (9→8→…→1) to reach Main Street.
   - **Level 2 – Da Burbs**: Well-connected network with ~50 % of streets ending in cul-de-sacs.
   - **Level 3 – Lots & Blocks**: Clean rectangular grid (streets extend off the map). No cul-de-sacs.
-
-## Deploy
-
-Pages is set to **Deploy from a branch → main / (root)**.  
-All future updates are pushed automatically; no manual GitHub steps required after the initial setup.
